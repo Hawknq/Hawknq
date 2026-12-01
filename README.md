@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://kick.com/hawkinq"><img alt="Kick" src="https://img.shields.io/badge/kick.com/hawkinq-53fc18?style=for-the-badge&logo=kick&logoColor=black&labelColor=0b0f16"></a>
   <a href="https://hawkingunion.space"><img alt="Web" src="https://img.shields.io/badge/hawkingunion.space-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=ef4444"></a>
   <a href="mailto:tuna.asma@outlook.com"><img alt="E-posta" src="https://img.shields.io/badge/iletişim-ef4444?style=for-the-badge&logo=maildotru&logoColor=white"></a>
 </p>
@@ -13,7 +14,7 @@
 
 - 🎓 Bilgisayar Programcılığı öğrencisiyim (Atatürk Üniversitesi), Uluslararası İlişkiler mezunuyum (Anadolu Üniversitesi).
 - 💼 2023'ten beri küçük freelance işler yapıyorum.
-- 🔴 Kick'te yayın yapıyorum.
+- 🟢 Kick'te yayın yapıyorum: **[kick.com/hawkinq](https://kick.com/hawkinq)**
 
 ## 🧩 Projeler
 
