@@ -9,9 +9,13 @@
   <a href="mailto:tuna.asma@outlook.com"><img alt="E-posta" src="https://img.shields.io/badge/iletişim-ef4444?style=for-the-badge&logo=maildotru&logoColor=white"></a>
 </p>
 
+<p align="center">
+  <img src="assets/family.png" alt="VOID ailesi" width="100%">
+</p>
+
 ## 👋 Merhaba, ben Tuna
 
-İnternette **Hawking** olarak tanınıyorum. **VOID** adlı kendi markam altında Discord ve Kick için botlar, Windows için masaüstü uygulamaları ve tarayıcı eklentileri geliştiriyorum. Hepsi koyu, sade VOID tasarımını ve kırmızı-beyaz huni logosunu paylaşıyor.
+İnternette **Hawking** olarak tanınıyorum. **VOID** adlı kendi markam altında Discord ve Kick için botlar, Windows için masaüstü uygulamaları ve tarayıcı eklentileri geliştiriyorum. Hepsi aynı koyu, sade **VOID** tasarım dilini ve kırmızı-beyaz imzayı paylaşıyor.
 
 - 🎓 Bilgisayar Programcılığı öğrencisiyim (Atatürk Üniversitesi), Uluslararası İlişkiler mezunuyum (Anadolu Üniversitesi).
 - 💼 2023'ten beri küçük freelance işler yapıyorum.
@@ -45,11 +49,27 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Deals"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Deals/main/images/banner.png" alt="VOID Deals"></a>
       <h3>VOID Deals</h3>
-      Steam istek listen indirime girince bildirim, büyük Steam indirimlerine geri sayım ve Epic'in haftalık ücretsiz oyunları.<br><br>
+      Steam istek listen indirime girince bildirim, büyük Steam indirimlerine geri sayım, Epic'in ücretsiz oyunları. Fiyatlar TL ve dolar, kur otomatik güncellenir.<br><br>
       <a href="https://github.com/Hawknq/VOID-Deals"><b>İndir →</b></a>
     </td>
   </tr>
 </table>
+
+## 📦 Bir bakışta
+
+| Ürün | Tür | Sürüm | Platform | |
+| --- | --- | :---: | --- | --- |
+| **VOID Discord · Kick** | Bot + web paneli | — | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
+| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/1.12.0-f33b46?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
+| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.3.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
+| **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.4.2-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
+
+## 🎨 VOID tasarım dili
+
+- **Koyu zemin, krem yazı, kırmızı vurgu.** Sol yarı beyaz, sağ yarı kırmızı: her logoda aynı imza.
+- **Sade ve hızlı.** Gereksiz süs yok; bilgi ilk bakışta okunur.
+- **Gizlilik önce.** Eklentiler hesap istemez, veri toplamaz; ayarlar yalnızca senin cihazında kalır.
+- **Türkçe arayüz.** Her ürün baştan Türkçe düşünülerek yapıldı.
 
 ## 🛠️ Kullandıklarım
 
