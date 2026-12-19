@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-4.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-5.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/about-2.svg" alt="Merhaba, ben Tuna" width="100%">
+  <img src="assets/about.svg" alt="Merhaba, ben Tuna" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://kick.com/hawkinq"><img src="assets/btn-kick-2.svg" alt="Kick: kick.com/hawkinq" width="24%"></a>
-  <a href="https://discord.gg/hawkingunion"><img src="assets/btn-dc-2.svg" alt="Discord: discord.gg/hawkingunion" width="24%"></a>
-  <a href="https://hawkingunion.space"><img src="assets/btn-web-2.svg" alt="Web: hawkingunion.space" width="24%"></a>
-  <a href="mailto:tuna.asma@outlook.com"><img src="assets/btn-mail-2.svg" alt="İletişim: e-posta" width="24%"></a>
+  <a href="https://kick.com/hawkinq"><img src="assets/btn-kick.svg" alt="Kick: kick.com/hawkinq" width="24%"></a>
+  <a href="https://discord.gg/hawkingunion"><img src="assets/btn-dc.svg" alt="Discord: discord.gg/hawkingunion" width="24%"></a>
+  <a href="https://hawkingunion.space"><img src="assets/btn-web.svg" alt="Web: hawkingunion.space" width="24%"></a>
+  <a href="mailto:tuna.asma@outlook.com"><img src="assets/btn-mail.svg" alt="İletişim: e-posta" width="24%"></a>
 </p>
 
 ## 👋 Merhaba, ben Tuna
@@ -38,7 +38,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Premium---Hawking-Limited-Edition/main/images/hero.png" alt="VOID Premium"></a>
-      <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="assets/card-prem.svg" alt="VOID Premium v1.12.0" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="assets/card-prem-2.svg" alt="VOID Premium v2.0.0" width="100%"></a>
       <p>Windows için Kick klip ve VOD indirici. 4K60 yükseltme, TikTok ve Shorts için dikey çıktı, kalıcı indirme kuyruğu, uygulama içinden güncelleme.</p>
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><b>İndir →</b></a>
     </td>
@@ -70,7 +70,7 @@
 | Ürün | Tür | Sürüm | Platform | |
 | --- | --- | :---: | --- | --- |
 | **VOID Discord · Kick** | Bot + web paneli | ![](https://img.shields.io/badge/canlı-ff3346?style=flat-square) | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
-| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/1.12.0-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
+| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/2.0.0-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
 | **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.0.0-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
