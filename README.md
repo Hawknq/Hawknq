@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Hawking · VOID" width="100%">
+  <img src="assets/header.svg?v=3" alt="Hawking · VOID" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/ticker.svg" alt="Discord ve Kick botları · Windows uygulamaları · Tarayıcı eklentileri" width="100%">
+  <img src="assets/ticker.svg?v=3" alt="Discord ve Kick botları · Windows uygulamaları · Tarayıcı eklentileri" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/family.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family.svg?v=3" alt="VOID ailesi" width="100%">
 </p>
 
 ## 👋 Merhaba, ben Tuna
