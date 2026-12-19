@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-2.svg" alt="Hawking · VOID" width="100%">
+  <img src="assets/header-4.svg" alt="Hawking · VOID" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-3.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-4.svg" alt="VOID ailesi" width="100%">
 </p>
 
 ## 👋 Merhaba, ben Tuna
