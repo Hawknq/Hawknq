@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" alt="Merhaba, ben Tuna" width="100%">
+  <img src="assets/about-2.svg" alt="Merhaba, ben Tuna" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://kick.com/hawkinq"><img src="assets/btn-kick.svg" alt="Kick: kick.com/hawkinq" width="24%"></a>
-  <a href="https://discord.gg/hawkingunion"><img src="assets/btn-dc.svg" alt="Discord: discord.gg/hawkingunion" width="24%"></a>
-  <a href="https://hawkingunion.space"><img src="assets/btn-web.svg" alt="Web: hawkingunion.space" width="24%"></a>
-  <a href="mailto:tuna.asma@outlook.com"><img src="assets/btn-mail.svg" alt="İletişim: e-posta" width="24%"></a>
+  <a href="https://kick.com/hawkinq"><img src="assets/btn-kick-2.svg" alt="Kick: kick.com/hawkinq" width="24%"></a>
+  <a href="https://discord.gg/hawkingunion"><img src="assets/btn-dc-2.svg" alt="Discord: discord.gg/hawkingunion" width="24%"></a>
+  <a href="https://hawkingunion.space"><img src="assets/btn-web-2.svg" alt="Web: hawkingunion.space" width="24%"></a>
+  <a href="mailto:tuna.asma@outlook.com"><img src="assets/btn-mail-2.svg" alt="İletişim: e-posta" width="24%"></a>
 </p>
 
 ## 👋 Merhaba, ben Tuna
