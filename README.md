@@ -73,8 +73,8 @@
 | **VOID Discord · Kick** | Bot + web paneli | — | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
 | **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/1.12.0-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
 | **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.0.0-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
-| **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-f5a524?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
-| **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
+| **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
+| **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
 
 <img src="assets/t-tasarim.png" alt="" width="100%">
 
