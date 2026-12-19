@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" alt="Hawking · VOID" width="100%">
+  <img src="assets/header.svg" alt="Hawking · VOID" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family.png" alt="VOID ailesi" width="100%">
+  <img src="assets/family.svg" alt="VOID ailesi" width="100%">
 </p>
 
 ## 👋 Merhaba, ben Tuna
@@ -50,6 +50,20 @@
       <a href="https://github.com/Hawknq/VOID-Deals"><b>İndir →</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Hawknq/void-capture"><img src="https://raw.githubusercontent.com/Hawknq/void-capture/main/images/hero.png" alt="VOID Capture"></a>
+      <h3>VOID Capture</h3>
+      Ekran görüntüsü al ve üstüne çiz, hassas bilgileri otomatik gizle. Sekmeni, masaüstünü ya da kameranı MP4, WEBM veya GIF olarak kaydet. Hesap yok, her şey bilgisayarında kalır.<br><br>
+      <a href="https://github.com/Hawknq/void-capture"><b>İndir →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/cards.png" alt="VOID tasarım dili">
+      <h3>Aynı dil, ayrı renk</h3>
+      Her ürün kendi rengini taşır ama zemin, yazı ve düzen aynıdır. Hepsi ücretsiz, hesap istemez ve verini dışarı göndermez.<br><br>
+      <a href="https://discord.gg/hawkingunion"><b>Topluluğa katıl →</b></a>
+    </td>
+  </tr>
 </table>
 
 <img src="assets/t-bakista.png" alt="" width="100%">
@@ -57,9 +71,10 @@
 | Ürün | Tür | Sürüm | Platform | |
 | --- | --- | :---: | --- | --- |
 | **VOID Discord · Kick** | Bot + web paneli | — | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
-| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/1.12.0-f33b46?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
-| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.3.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
-| **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.4.2-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
+| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/1.12.0-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
+| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.0.0-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
+| **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-f5a524?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
+| **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
 
 <img src="assets/t-tasarim.png" alt="" width="100%">
 
