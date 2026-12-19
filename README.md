@@ -11,20 +11,19 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" alt="Merhaba, ben Tuna" width="100%">
+  <img src="assets/about-2.svg" alt="Merhaba, ben Tuna" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://kick.com/hawkinq"><img src="assets/btn-kick-2.svg" alt="Kick: kick.com/hawkinq" width="24%"></a>
+  <a href="https://discord.gg/hawkingunion"><img src="assets/btn-dc-2.svg" alt="Discord: discord.gg/hawkingunion" width="24%"></a>
+  <a href="https://hawkingunion.space"><img src="assets/btn-web-2.svg" alt="Web: hawkingunion.space" width="24%"></a>
+  <a href="mailto:tuna.asma@outlook.com"><img src="assets/btn-mail-2.svg" alt="İletişim: e-posta" width="24%"></a>
 </p>
 
 ## 👋 Merhaba, ben Tuna
 
 İnternette **Hawking** olarak tanınıyorum. **VOID** adlı kendi markam altında Discord ve Kick için botlar, Windows için masaüstü uygulamaları ve tarayıcı eklentileri geliştiriyorum. Hepsi aynı koyu, sade **VOID** tasarım dilini ve kırmızı-beyaz imzayı paylaşıyor.
-
-| | |
-| :-- | :-- |
-| 🎓 **Eğitim** | Bilgisayar Programcılığı öğrencisi (Atatürk Üniversitesi), Uluslararası İlişkiler mezunu (Anadolu Üniversitesi) |
-| 💼 **İş** | 2023’ten beri küçük freelance işler |
-| 🟢 **Yayın** | Kick’te canlı yayın: **[kick.com/hawkinq](https://kick.com/hawkinq)** |
-| 💬 **Topluluk** | VOID botlarının evi: **[discord.gg/hawkingunion](https://discord.gg/hawkingunion)** |
-| 🛠️ **Üzerinde çalıştığım** | JavaScript, Node.js, SQL · bot, masaüstü uygulaması, eklenti |
 
 <img src="assets/t-projeler.png" alt="" width="100%">
 
@@ -92,15 +91,6 @@
   <img alt="Electron" src="https://img.shields.io/badge/Electron-0b0f16?style=for-the-badge&logo=electron&logoColor=9FEAF9">
   <img alt="discord.js" src="https://img.shields.io/badge/discord.js-0b0f16?style=for-the-badge&logo=discord&logoColor=5865F2">
   <img alt="Chrome Extensions" src="https://img.shields.io/badge/Chrome_Extensions-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-</p>
-
-<img src="assets/t-baglanti.png" alt="" width="100%">
-
-<p align="center">
-  <a href="https://kick.com/hawkinq"><img alt="Kick" src="https://img.shields.io/badge/Yayın-kick.com/hawkinq-53fc18?style=for-the-badge&logo=kick&logoColor=black&labelColor=0b0f16"></a>
-  <a href="https://discord.gg/hawkingunion"><img alt="Discord" src="https://img.shields.io/badge/Topluluk-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0f16"></a>
-  <a href="https://hawkingunion.space"><img alt="Web" src="https://img.shields.io/badge/Web-hawkingunion.space-ef4444?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b0f16"></a>
-  <a href="mailto:tuna.asma@outlook.com"><img alt="E-posta" src="https://img.shields.io/badge/E--posta-tuna.asma@outlook.com-0b0f16?style=for-the-badge&logo=maildotru&logoColor=ef4444"></a>
 </p>
 
 <p align="center">
