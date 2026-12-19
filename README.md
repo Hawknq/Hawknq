@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-2.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-3.svg" alt="VOID ailesi" width="100%">
 </p>
 
 ## 👋 Merhaba, ben Tuna
