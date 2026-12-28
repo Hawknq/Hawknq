@@ -38,7 +38,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Premium---Hawking-Limited-Edition/main/images/hero.png" alt="VOID Premium"></a>
-      <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="assets/card-prem-4.svg" alt="VOID Premium v2.3.0" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="assets/card-prem-5.svg" alt="VOID Premium v2.3.1" width="100%"></a>
       <p>Windows için Kick klip ve VOD indirici. 4K60 yükseltme, TikTok ve Shorts için dikey çıktı, kalıcı indirme kuyruğu, uygulama içinden güncelleme.</p>
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><b>İndir →</b></a>
     </td>
@@ -70,7 +70,7 @@
 | Ürün | Tür | Sürüm | Platform | |
 | --- | --- | :---: | --- | --- |
 | **VOID Discord · Kick** | Bot + web paneli | ![](https://img.shields.io/badge/canlı-ff3346?style=flat-square) | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
-| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/2.3.0-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
+| **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/2.3.1-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
 | **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.0.0-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
