@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-5.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-6.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Quality"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Quality/main/images/hero.png" alt="VOID Quality"></a>
-      <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual.svg" alt="VOID Quality v2.0.0" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual-2.svg" alt="VOID Quality v2.1.0" width="100%"></a>
       <p>YouTube kalitesini FPS’e göre otomatik ayarlar, her sekmenin sesini ayrı ayrı %600’e kadar yükseltir. Hız ve ses hafızası, görüntü iyileştirme.</p>
       <a href="https://github.com/Hawknq/VOID-Quality"><b>İndir →</b></a>
     </td>
@@ -71,7 +71,7 @@
 | --- | --- | :---: | --- | --- |
 | **VOID Discord · Kick** | Bot + web paneli | ![](https://img.shields.io/badge/canlı-ff3346?style=flat-square) | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
 | **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/2.4.1-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
-| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.0.0-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
+| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.1.0-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
 
