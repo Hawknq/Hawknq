@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-9.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-10.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
@@ -65,9 +65,9 @@
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/gif.png" alt="VOID Loop" width="70%"></a><br>
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop.svg" alt="VOID Loop v1.5.0" width="70%"></a>
-      <p>Fotoğrafa ses ekler, videoyu kırpıp GIF ya da WhatsApp çıkartması yapar. Sitelerdeki görselleri sağ tıkla PNG, JPG veya GIF olarak kaydeder.</p>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png" alt="VOID Loop" width="50%"></a><br>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-2.svg" alt="VOID Loop v1.6.0" width="50%"></a>
+      <p>Fotoğrafa ses ekler; videoyu ya da ekranını kırpıp GIF veya WhatsApp çıkartması yapar.<br>Sitelerdeki görselleri sağ tıkla PNG, JPG veya GIF olarak kaydeder.</p>
       <a href="https://github.com/Hawknq/VOID-Loop"><b>İndir →</b></a>
     </td>
   </tr>
@@ -82,7 +82,7 @@
 | **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.1.1-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.0-8b5cf6?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
-| **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.5.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
+| **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.6.0-f33b46?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
 
 <img src="assets/t-tasarim.png" alt="" width="100%">
 
