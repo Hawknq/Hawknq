@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-14.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-15.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><b>İndir →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Hawknq/VOID-Quality"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Quality/main/images/hero.png?v=2915" alt="VOID Quality"></a>
+      <a href="https://github.com/Hawknq/VOID-Quality"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Quality/main/images/hero.png?v=2916" alt="VOID Quality"></a>
       <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual-6.svg" alt="VOID Quality v2.2.2" width="100%"></a>
       <p>Her sitede sekme sesini ayrı ayrı %600’e kadar yükseltir ve görüntüyü iyileştirir. YouTube’da ayrıca kaliteyi FPS’e göre otomatik ayarlar.</p>
       <a href="https://github.com/Hawknq/VOID-Quality"><b>İndir →</b></a>
@@ -51,13 +51,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Hawknq/VOID-Deals"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Deals/main/images/hero.png?v=2915" alt="VOID Deals"></a>
+      <a href="https://github.com/Hawknq/VOID-Deals"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Deals/main/images/hero.png?v=2916" alt="VOID Deals"></a>
       <a href="https://github.com/Hawknq/VOID-Deals"><img src="assets/card-deal-4.svg" alt="VOID Deals v1.9.2" width="100%"></a>
       <p>Steam istek listen indirime girince bildirim, tarihi dip fiyat alarmı, büyük indirimlere geri sayım, Epic’in ücretsiz oyunları. Fiyatlar TL ve dolar.</p>
       <a href="https://github.com/Hawknq/VOID-Deals"><b>İndir →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Hawknq/void-capture"><img src="https://raw.githubusercontent.com/Hawknq/void-capture/main/images/hero.png?v=2915" alt="VOID Capture"></a>
+      <a href="https://github.com/Hawknq/void-capture"><img src="https://raw.githubusercontent.com/Hawknq/void-capture/main/images/hero.png?v=2916" alt="VOID Capture"></a>
       <a href="https://github.com/Hawknq/void-capture"><img src="assets/card-cap-4.svg" alt="VOID Capture v1.6.2" width="100%"></a>
       <p>Ekran görüntüsü al ve üstüne çiz, hassas bilgileri otomatik gizle. Sekmeni, masaüstünü ya da kameranı kaydet. Hesap yok, her şey bilgisayarında kalır.</p>
       <a href="https://github.com/Hawknq/void-capture"><b>İndir →</b></a>
@@ -65,8 +65,8 @@
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png?v=2915" alt="VOID Loop" width="50%"></a><br>
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-6.svg" alt="VOID Loop v1.8.1" width="50%"></a>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png?v=2916" alt="VOID Loop" width="50%"></a><br>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-7.svg" alt="VOID Loop v1.9.0" width="50%"></a>
       <p>Fotoğrafa ses ekler; videoyu ya da ekranını kırpıp GIF veya WhatsApp çıkartması yapar.<br>Sitelerdeki görselleri sağ tıkla PNG, JPG veya GIF olarak kaydeder.</p>
       <a href="https://github.com/Hawknq/VOID-Loop"><b>İndir →</b></a>
     </td>
@@ -82,7 +82,7 @@
 | **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.2.2-ff3346?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.9.2-ffc22e?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.6.2-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
-| **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.8.1-ff8a1f?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
+| **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.9.0-ff8a1f?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
 
 <img src="assets/t-tasarim.png" alt="" width="100%">
 

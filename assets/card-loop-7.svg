@@ -10,4 +10,4 @@
 <text x="82" y="60" fill="#8b949e" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="12.5">GIF · Çıkartma · Chrome · Brave · Opera</text>
 <g transform="translate(596,42)"><rect x="-84" y="-15" width="80" height="30" rx="15" fill="#ff8a1f" fill-opacity=".12" stroke="#ff8a1f"><animate attributeName="fill-opacity" values=".12;.3;.12" dur="2.4s" repeatCount="indefinite"/></rect>
 <circle cx="-68" cy="0" r="4" fill="#ff8a1f"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
-<text x="-34" y="5" text-anchor="middle" fill="#ff8a1f" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">v1.8.1</text></g></svg>
+<text x="-34" y="5" text-anchor="middle" fill="#ff8a1f" font-family="'Segoe UI','DejaVu Sans',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">v1.9.0</text></g></svg>
