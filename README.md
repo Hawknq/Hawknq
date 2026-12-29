@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/header-4.svg" alt="Hawking · VOID" width="100%">
+  <img src="assets/header-5.svg" alt="Hawking · VOID" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/ticker-2.svg" alt="Discord ve Kick botları · Windows uygulamaları · Tarayıcı eklentileri" width="100%">
+  <img src="assets/ticker-3.svg" alt="Discord ve Kick botları · Windows uygulamaları · Tarayıcı eklentileri" width="100%">
 </p>
 
 <p align="center">
