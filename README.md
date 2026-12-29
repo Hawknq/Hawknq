@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-6.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-7.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
