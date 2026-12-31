@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png?v=2917" alt="VOID Loop" width="50%"></a><br>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png?v=3112" alt="VOID Loop" width="50%"></a><br>
       <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-11.svg" alt="VOID Loop v1.15.0" width="50%"></a>
       <p>Fotoğrafa ses ekler; videoyu ya da ekranını kırpıp GIF veya WhatsApp çıkartması yapar.<br>Sitelerdeki görselleri sağ tıkla PNG, JPG veya GIF olarak kaydeder.</p>
       <a href="https://github.com/Hawknq/VOID-Loop"><b>İndir →</b></a>
