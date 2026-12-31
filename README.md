@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about-2.svg" alt="Merhaba, ben Tuna" width="100%">
+  <img src="assets/about-3.svg" alt="Merhaba, ben Tuna" width="100%">
 </p>
 
 <p align="center">
@@ -20,10 +20,6 @@
   <a href="https://hawkingunion.space"><img src="assets/btn-web-2.svg" alt="Web: hawkingunion.space" width="24%"></a>
   <a href="mailto:tuna.asma@outlook.com"><img src="assets/btn-mail-2.svg" alt="İletişim: e-posta" width="24%"></a>
 </p>
-
-## 👋 Merhaba, ben Tuna
-
-İnternette **Hawking** olarak tanınıyorum. **VOID** adlı kendi markam altında Discord ve Kick için botlar, Windows için masaüstü uygulamaları ve tarayıcı eklentileri geliştiriyorum. Hepsi aynı koyu, sade **VOID** tasarım dilini ve kırmızı-beyaz imzayı paylaşıyor.
 
 <img src="assets/t-projeler.png" alt="" width="100%">
 
