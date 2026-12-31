@@ -44,7 +44,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Quality"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Quality/main/images/hero.png?v=2917" alt="VOID Quality"></a>
-      <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual-7.svg" alt="VOID Quality v2.2.3" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual-8.svg" alt="VOID Quality v2.2.4" width="100%"></a>
       <p>Her sitede sekme sesini ayrı ayrı %600’e kadar yükseltir ve görüntüyü iyileştirir. YouTube’da ayrıca kaliteyi FPS’e göre otomatik ayarlar.</p>
       <a href="https://github.com/Hawknq/VOID-Quality"><b>İndir →</b></a>
     </td>
@@ -79,7 +79,7 @@
 | --- | --- | :---: | --- | --- |
 | **VOID Discord · Kick** | Bot + web paneli | ![](https://img.shields.io/badge/canlı-ff3346?style=flat-square) | Discord, Kick | [hawkingunion.space](https://hawkingunion.space) |
 | **VOID Premium** | Masaüstü uygulaması | ![](https://img.shields.io/badge/2.4.1-22c55e?style=flat-square) | Windows | [İndir](https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition) |
-| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.2.3-ff3346?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
+| **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.2.4-ff3346?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.9.2-ffc22e?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.6.2-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
 | **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.14.0-ff8a1f?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
