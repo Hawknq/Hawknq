@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-16.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-17.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@
   <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png?v=2917" alt="VOID Loop" width="50%"></a><br>
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-8.svg" alt="VOID Loop v1.10.0" width="50%"></a>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-9.svg" alt="VOID Loop v1.11.0" width="50%"></a>
       <p>Fotoğrafa ses ekler; videoyu ya da ekranını kırpıp GIF veya WhatsApp çıkartması yapar.<br>Sitelerdeki görselleri sağ tıkla PNG, JPG veya GIF olarak kaydeder.</p>
       <a href="https://github.com/Hawknq/VOID-Loop"><b>İndir →</b></a>
     </td>
@@ -82,7 +82,7 @@
 | **VOID Quality** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/2.2.3-ff3346?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Quality) |
 | **VOID Deals** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.9.2-ffc22e?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Deals) |
 | **VOID Capture** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.6.2-22b8f0?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/void-capture) |
-| **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.10.0-ff8a1f?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
+| **VOID Loop** | Tarayıcı eklentisi | ![](https://img.shields.io/badge/1.11.0-ff8a1f?style=flat-square) | Chrome · Brave · Opera | [İndir](https://github.com/Hawknq/VOID-Loop) |
 
 <img src="assets/t-tasarim.png" alt="" width="100%">
 
