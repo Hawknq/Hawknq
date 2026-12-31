@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/family-18.svg" alt="VOID ailesi" width="100%">
+  <img src="assets/family-19.svg" alt="VOID ailesi" width="100%">
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="https://hawkingunion.space"><img src="assets/bots.png" alt="VOID Discord & Kick" width="100%"></a>
-  <a href="https://hawkingunion.space"><img src="assets/card-bots-2.svg" alt="VOID Botlar canlı" width="100%"></a>
+  <a href="https://hawkingunion.space"><img src="assets/card-bots-3.svg" alt="VOID Botlar canlı" width="100%"></a>
 </p>
 
 <p align="center">Moderasyon, 24 kategorili loglar, seviye sistemi, ekonomi oyunu, ticket, yayın bildirimleri ve tarayıcıdan yönetilen web paneli. 115+ komut, 30+ modül, ücretsiz.<br><a href="https://hawkingunion.space"><b>hawkingunion.space →</b></a></p>
@@ -38,13 +38,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Premium---Hawking-Limited-Edition/main/images/hero.png" alt="VOID Premium"></a>
-      <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="assets/card-prem-8.svg" alt="VOID Premium v2.4.1" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><img src="assets/card-prem-9.svg" alt="VOID Premium v2.4.1" width="100%"></a>
       <p>Windows için Kick klip ve VOD indirici. 4K60 yükseltme, TikTok ve Shorts için dikey çıktı, kalıcı indirme kuyruğu, uygulama içinden güncelleme.</p>
       <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition"><b>İndir →</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Quality"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Quality/main/images/hero.png?v=2917" alt="VOID Quality"></a>
-      <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual-9.svg" alt="VOID Quality v2.2.4" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Quality"><img src="assets/card-qual-10.svg" alt="VOID Quality v2.2.4" width="100%"></a>
       <p>Her sitede sekme sesini ayrı ayrı %600’e kadar yükseltir ve görüntüyü iyileştirir. YouTube’da ayrıca kaliteyi FPS’e göre otomatik ayarlar.</p>
       <a href="https://github.com/Hawknq/VOID-Quality"><b>İndir →</b></a>
     </td>
@@ -52,13 +52,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/VOID-Deals"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Deals/main/images/hero.png?v=2917" alt="VOID Deals"></a>
-      <a href="https://github.com/Hawknq/VOID-Deals"><img src="assets/card-deal-5.svg" alt="VOID Deals v1.9.2" width="100%"></a>
+      <a href="https://github.com/Hawknq/VOID-Deals"><img src="assets/card-deal-6.svg" alt="VOID Deals v1.9.2" width="100%"></a>
       <p>Steam istek listen indirime girince bildirim, tarihi dip fiyat alarmı, büyük indirimlere geri sayım, Epic’in ücretsiz oyunları. Fiyatlar TL ve dolar.</p>
       <a href="https://github.com/Hawknq/VOID-Deals"><b>İndir →</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Hawknq/void-capture"><img src="https://raw.githubusercontent.com/Hawknq/void-capture/main/images/hero.png?v=2917" alt="VOID Capture"></a>
-      <a href="https://github.com/Hawknq/void-capture"><img src="assets/card-cap-5.svg" alt="VOID Capture v1.6.2" width="100%"></a>
+      <a href="https://github.com/Hawknq/void-capture"><img src="assets/card-cap-6.svg" alt="VOID Capture v1.6.2" width="100%"></a>
       <p>Ekran görüntüsü al ve üstüne çiz, hassas bilgileri otomatik gizle. Sekmeni, masaüstünü ya da kameranı kaydet. Hesap yok, her şey bilgisayarında kalır.</p>
       <a href="https://github.com/Hawknq/void-capture"><b>İndir →</b></a>
     </td>
@@ -66,7 +66,7 @@
   <tr>
     <td colspan="2" align="center" valign="top">
       <a href="https://github.com/Hawknq/VOID-Loop"><img src="https://raw.githubusercontent.com/Hawknq/VOID-Loop/main/images/hero.png?v=3112" alt="VOID Loop" width="50%"></a><br>
-      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-12.svg" alt="VOID Loop v1.15.0" width="50%"></a>
+      <a href="https://github.com/Hawknq/VOID-Loop"><img src="assets/card-loop-13.svg" alt="VOID Loop v1.15.0" width="50%"></a>
       <p>Fotoğrafa ses ekler; videoyu ya da ekranını kırpıp GIF veya WhatsApp çıkartması yapar.<br>Sitelerdeki görselleri sağ tıkla PNG, JPG veya GIF olarak kaydeder.</p>
       <a href="https://github.com/Hawknq/VOID-Loop"><b>İndir →</b></a>
     </td>

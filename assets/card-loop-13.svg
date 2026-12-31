@@ -5,7 +5,7 @@
 <rect width="620" height="84" fill="#161b22"/><rect width="620" height="84" fill="url(#bg)"/>
 <g clip-path="url(#c)"><rect width="620" height="3" fill="#ff8a1f"/><rect width="620" height="3" fill="url(#sh)"/></g>
 <rect x=".5" y="-1" width="619" height="84" fill="none" stroke="#30363d"/>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0" dur="3.6s" repeatCount="indefinite"/><svg x="16" y="16" width="52" height="52" viewBox="0 0 128 128"><style>
+<g><svg x="16" y="16" width="52" height="52" viewBox="0 0 128 128"><style>
 .L1-run{stroke-dasharray:14 86;animation:L1-run 2.4s linear infinite}
 .L1-run2{animation-delay:-1.2s}
 .L1-play{transform-box:fill-box;transform-origin:center;animation:L1-beat 1.2s ease-in-out infinite}
